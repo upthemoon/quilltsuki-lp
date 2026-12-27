@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://quilltsuki.upthemoon.co.jp/sitemap.xml
